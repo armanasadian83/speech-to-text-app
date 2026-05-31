@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face{font-family: fugen-font; src: url("/Fonts/B_Yekan/Yekan.ttf");}
+*{font-family: fugen-font;}
+.inputFont{font-family:'Times New Roman', Times, serif !important;}
+input, textarea{font-family:'Times New Roman', Times, serif !important;}
+
+html{overflow-x: hidden;}
+
+
+.custom-scrollbar::-webkit-scrollbar, .voiceList::-webkit-scrollbar{width: 8px;}
+.custom-scrollbar::-webkit-scrollbar-track, .voiceList::-webkit-scrollbar-track{background: #F0F0F0;}
+.custom-scrollbar::-webkit-scrollbar-thumb, .voiceList::-webkit-scrollbar-thumb{background: #DADADA; border-radius: 10px; cursor: pointer;}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover, .voiceList::-webkit-scrollbar-thumb:hover {background: #c6c6c6;}
+
+.englishText span{font-family: 'Times New Roman', Times, serif !important;}
+.englishFont{font-family: 'Times New Roman', Times, serif !important;}
